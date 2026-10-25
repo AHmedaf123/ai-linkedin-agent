@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Beyond Naturalness: Probing Automated Text-To-Speech Evaluators on Linguistically Grounded Dimensions",
-    "timestamp": "2026-08-11T05:48:47.048307"
-  },
-  {
     "topic": "Debugging AI Model Outputs: Techniques for Effective Error Analysis",
     "timestamp": "2026-08-12T06:08:49.023053"
   },
@@ -198,5 +194,9 @@
   {
     "topic": "Optimizing AI Model Deployment Strategies for Serverless Architectures",
     "timestamp": "2026-10-24T09:13:52.844908"
+  },
+  {
+    "topic": "AI Techniques for Energy-Efficient Neural Network Deployment on Mobile Devices",
+    "timestamp": "2026-10-25T09:31:11.313237"
   }
 ]
