@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Debugging AI Model Outputs: Techniques for Effective Error Analysis",
-    "timestamp": "2026-08-12T06:08:49.023053"
-  },
-  {
     "topic": "Integrating Explainable AI in Predictive Maintenance Systems",
     "timestamp": "2026-08-13T06:10:41.369620"
   },
@@ -198,5 +194,9 @@
   {
     "topic": "AI Techniques for Energy-Efficient Neural Network Deployment on Mobile Devices",
     "timestamp": "2026-10-25T09:31:11.313237"
+  },
+  {
+    "topic": "Agentic Geometric Perception",
+    "timestamp": "2026-12-04T05:40:20.163907"
   }
 ]
